@@ -1,19 +1,154 @@
 {
-  "_leia": "Ajustes manuais do mídia kit. 'excluir': nomes que não ganham página. 'influs': por nome artístico (igual à planilha): linha, destaques, cases extras (vêm antes da planilha), contato e números do TikTok (atualizados 1x por mês).",
+  "_leia": "Ajustes manuais do mídia kit. 'excluir': nomes que não ganham página. 'influs': por nome artístico (igual à planilha): linha, destaques, cases extras (vêm antes da planilha), contato e números do TikTok (atualizados 1x por mês). 'resumo' é o texto de apresentação em 3ª pessoa (a página usa este em vez do RESUMO da planilha, que o influ escreve em 1ª pessoa no formulário).",
   "contato_padrao": "casting@hapucc.com",
-  "excluir": ["Laura te Leva"],
+  "excluir": [
+    "Laura te Leva"
+  ],
   "influs": {
     "Pedro Ottoni": {
       "linha": "Ator e criador de conteúdo · Humor",
-      "destaques": ["Minha Primeira Namorada · Globoplay", "12 Signos de Valentina · Netflix"],
+      "destaques": [
+        "Minha Primeira Namorada · Globoplay",
+        "12 Signos de Valentina · Netflix"
+      ],
       "contato": "pedroottoni@hapucc.com",
-      "tiktok_seguidores": 1200000, "tiktok_curtidas": 29600000, "tiktok_atualizado": "21/12/2026"
+      "tiktok_seguidores": 1200000,
+      "tiktok_curtidas": 29600000,
+      "tiktok_atualizado": "21/12/2026"
     },
-    "Manu Morelli": {"cases": ["Tapete Vermelho Beleza Fatal", "MAC", "Francis"]},
-    "Nalim Kirch": {"cases": ["EBAC", "Opera Air", "L'Oréal Paris"]},
-    "Luana Victória": {"cases": ["Valdo Hair", "EBAC", "Airbrush"]},
-    "Manu Campani": {"cases": ["Gym Rats", "Nivea", "CeraVe"]},
-    "Reberth": {"cases": ["Netflix Brasil"]},
-    "Eddy Silva": {"cases": ["Magalu", "BYD", "Brastemp"]}
+    "Manu Morelli": {
+      "cases": [
+        "Tapete Vermelho Beleza Fatal",
+        "MAC",
+        "Francis"
+      ],
+      "resumo": "Manu Morelli é atriz, roteirista e criadora de conteúdo, com trajetória no audiovisual desde a infância. Sua comunicação transita entre humor, cultura, comportamento e micropolítica, a partir de vivências pessoais e de um olhar atento ao cotidiano. Cursa licenciatura em Teatro na UNIRIO.",
+      "tiktok_seguidores": 3191,
+      "tiktok_curtidas": 15600,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Nalim Kirch": {
+      "cases": [
+        "EBAC",
+        "Opera Air",
+        "L'Oréal Paris"
+      ],
+      "resumo": "Nalim Kirch é criadora de conteúdo, cantora e compositora, presente na internet desde 2017. Com o YouTube como principal plataforma, fala de lifestyle, moda, beleza, viagens e rotina com humor, ironia e uma linguagem próxima. Em paralelo, desenvolve sua carreira musical no pop, o que abre espaço para projetos que unem música e conteúdo.",
+      "tiktok_seguidores": 438600,
+      "tiktok_curtidas": 15400000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Luana Victória": {
+      "cases": [
+        "Valdo Hair",
+        "EBAC",
+        "Airbrush"
+      ],
+      "resumo": "Luana Victória é criadora de conteúdo e cantora, na interseção entre música, entretenimento e cultura pop. Desde 2022 transforma referências de fandoms, festivais, cinema, teatro e games em conteúdo, com presença frequente em eventos como CCXP, BGS e Riot Games. É parceira da Twitch e também está no TikTok e no YouTube.",
+      "tiktok_seguidores": 178500,
+      "tiktok_curtidas": 2000000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Manu Campani": {
+      "cases": [
+        "Gym Rats",
+        "Nivea",
+        "CeraVe"
+      ],
+      "resumo": "Manu Campani é atriz e criadora de conteúdo. Seus vídeos de humor, POVs e situações do cotidiano incorporam referências de cultura pop, filmes e séries, e a experiência como atriz dá força à construção de personagens e cenas. Um território natural para marcas de entretenimento e cultura digital.",
+      "tiktok_seguidores": 103900,
+      "tiktok_curtidas": 6500000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Reberth": {
+      "cases": [
+        "Netflix Brasil"
+      ],
+      "resumo": "Reberth é criador de conteúdo e editor de vídeo, com trajetória digital iniciada em 2017 e retomada em 2025. Seu conteúdo parte do humor e da linguagem audiovisual em esquetes, vlogs e formatos autorais, com a edição como marca registrada e uma comunicação descontraída e próxima.",
+      "tiktok_seguidores": 167900,
+      "tiktok_curtidas": 6100000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Eddy Silva": {
+      "cases": [
+        "Magalu",
+        "BYD",
+        "Brastemp"
+      ],
+      "resumo": "Eddy Silva é criador de conteúdo e comunicador, pai de primeira viagem. Seu conteúdo passa por paternidade, moda, beleza, lifestyle, fitness, cultura pop e pets, com uma comunicação direta, opinativa e bem-humorada que transforma o dia a dia em conversas de identificação.",
+      "tiktok_seguidores": 324400,
+      "tiktok_curtidas": 29100000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Julia Bhering": {
+      "resumo": "Julia Bhering é feita de referências, descobertas e muito bom gosto. Curiosa por natureza, está sempre em busca de novas experiências, seja um restaurante, uma viagem ou aquele lugarzinho que ninguém conhece (ainda). Seu conteúdo mistura lifestyle, moda, beleza e o universo curly hair com autenticidade e estética impecável: a amiga que sempre vale a pena acompanhar.",
+      "tiktok_seguidores": 363600,
+      "tiktok_curtidas": 7400000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Sofia Brayner": {
+      "resumo": "Sofia Brayner é cineasta e criadora de conteúdo. Seus vídeos têm linguagem cinematográfica e misturam narrativa, estética e reflexão, passando por viagens, livros, cinema, comportamento e desenvolvimento pessoal. Com uma comunicação sensível, autêntica e intimista, transforma experiências do cotidiano em pequenos curtas que criam conexão e puxam conversa.",
+      "tiktok_seguidores": 16200,
+      "tiktok_curtidas": 923600,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Nicoly": {
+      "resumo": "Nicoly cria conteúdos que misturam nostalgia, cultura pop e referências da internet que marcaram gerações. Apaixonada por estética e edição criativa, transforma essas referências em vídeos visualmente marcantes e fáceis de compartilhar, que geram identificação e aquela sensação de \"eu lembro disso\".",
+      "tiktok_seguidores": 156300,
+      "tiktok_curtidas": 4500000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Vic": {
+      "resumo": "Vic é ilustradora e criadora de conteúdo do Wonderviic, um universo autoral que conecta arte, moda, música e cultura pop. Para ela, essas referências caminham juntas e ajudam a deixar o mundo um pouco menos chato e adulto. Em seus conteúdos, incentiva a comunidade a encontrar a versão de si que a própria criança interior aprovaria.",
+      "tiktok_obs": "536 seguidores em 21/12/2026: abaixo de 1.000, não aparece na página"
+    },
+    "Giuliano Roy": {
+      "resumo": "Giuliano Roy é criador de conteúdo nos territórios de maquiagem, beleza e cultura LGBTQIA+, com o humor como tom de voz. Seu conteúdo articula identidade, expressão e estética com uma comunicação próxima, e se conecta a marcas que querem participar dessas conversas com relevância e personalidade.",
+      "tiktok_seguidores": 136700,
+      "tiktok_curtidas": 3800000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Fabrício": {
+      "resumo": "Fabrício é criador de conteúdo e fotógrafo, com atuação em moda, lifestyle e cultura. Traduz tendências e códigos de estilo em conteúdos leves, visuais e com apuro estético, sempre com uma comunicação espontânea e bem-humorada. Hoje tem foco crescente em moda, fotografia e direção criativa.",
+      "tiktok_seguidores": 390500,
+      "tiktok_curtidas": 21900000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Julia Rezende": {
+      "resumo": "Julia Rezende, a Jubs, é criadora de conteúdo e cineasta. Fala sobre cinema, livros e o que está consumindo no momento, sempre com atenção à estética e à construção criativa de cada vídeo. Mantém uma relação próxima com a comunidade por meio de conversas, jogos, lives e projetos manuais.",
+      "tiktok_seguidores": 27800,
+      "tiktok_curtidas": 3300000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Luke Xavier": {
+      "resumo": "Luke Xavier é criador de conteúdo com foco em moda, cultura e comportamento. Aborda peças, história da moda e tendências, conectando essas referências à cultura pop e à música. Baseado no Rio Grande do Sul, vai a São Paulo com frequência, o que amplia sua disponibilidade para eventos e ativações.",
+      "tiktok_seguidores": 78300,
+      "tiktok_curtidas": 7600000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Marvin": {
+      "resumo": "Marvin é criador de conteúdo de entretenimento, lifestyle e comportamento, misturando rotina, treino, alimentação, produtividade e tecnologia. Seus vídeos partem de desafios e testes práticos para contar histórias que informam e divertem ao mesmo tempo, com uma comunicação leve, espontânea e bem-humorada.",
+      "tiktok_seguidores": 25200,
+      "tiktok_curtidas": 476900,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Rodrigo Ladeira": {
+      "resumo": "Rodrigo Ladeira é diretor audiovisual e criador de conteúdo, à frente da produtora Doma02 há 15 anos. Sua série \"Eu tenho uma nova obsessão\" transforma temas pouco conhecidos de cultura, história, design, arquitetura e música em histórias contadas com contexto, humor e o cuidado de imagem de quem dirige.",
+      "tiktok_seguidores": 14900,
+      "tiktok_curtidas": 458700,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Jessica Marques": {
+      "resumo": "Jessica Marques é atriz e criadora de conteúdo, com uma presença digital ligada ao audiovisual, à moda e ao entretenimento. Em seu perfil compartilha cenas de novelas e séries, bastidores de gravações e trabalhos da sua trajetória artística, além de eventos, pré-estreias e produções de moda.",
+      "tiktok_seguidores": 49800,
+      "tiktok_curtidas": 1600000,
+      "tiktok_atualizado": "21/12/2026"
+    },
+    "Bruno Zegaib": {
+      "resumo": "Bruno Zegaib é criador de conteúdo de humor, com foco em narrativas em POV. Explora situações de constrangimento, reações do cotidiano e personagens próprios, combinando atuação e observação em formatos que geram identificação e permitem integrar marcas de forma natural.",
+      "tiktok_seguidores": 47700,
+      "tiktok_curtidas": 3900000,
+      "tiktok_atualizado": "21/12/2026"
+    }
   }
 }

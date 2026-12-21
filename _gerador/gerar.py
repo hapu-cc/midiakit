@@ -65,13 +65,17 @@ def pagina(cfg, d, hoje):
     import unicodedata
     def norm(t): return unicodedata.normalize("NFKD", (t or "").lower()).encode("ascii", "ignore").decode()
     seg = int(d["followers_count"]); todos = d["media"]["data"]; posts = todos[:12]
-    vids = [p for p in posts if p.get("view_count")]
+    vids = [p for p in todos if p.get("view_count")][:12]
     media_views = sum(int(p["view_count"]) for p in vids) / len(vids) if vids else 0
     eng = sum(int(p.get("like_count", 0)) + int(p.get("comments_count", 0)) for p in posts) / len(posts) / seg * 100 if posts else 0
-    curt_ocultas = posts and all(int(p.get("like_count") or 0) == 0 for p in posts)
-    alc = lambda p: int(p.get("view_count") or p.get("like_count") or 0)
+    curt_ocultas = bool(posts) and sum(1 for p in posts if int(p.get("like_count") or 0) == 0) >= len(posts) / 2
+    media_com = sum(int(p.get("comments_count") or 0) for p in posts) / len(posts) if posts else 0
     ult = datetime.datetime.strptime(todos[0]["timestamp"][:10], "%Y-%m-%d") if todos else datetime.datetime.now()
     janela = [p for p in todos if (ult - datetime.datetime.strptime(p["timestamp"][:10], "%Y-%m-%d")).days <= 60]
+    if any(p.get("view_count") for p in janela): met, met_lbl = "view_count", "views"
+    elif not curt_ocultas: met, met_lbl = "like_count", "curtidas"
+    else: met, met_lbl = "comments_count", "comentários"
+    alc = lambda p: int(p.get(met) or 0)
     maior = max(janela, key=alc) if janela else None
     foto = cfg.get("_foto") or imagem(d.get("profile_picture_url"))
     iniciais = "".join(w[0] for w in cfg["nome"].split()[:2]).upper()
@@ -112,7 +116,7 @@ def pagina(cfg, d, hoje):
     marcas = "".join(f"<li>{e(m)}</li>" for m in cfg.get("marcas", []))
     dest = "".join(f"<li>{e(x)}</li>" for x in cfg.get("destaques", []))
     pico = br(alc(maior)) if maior else "—"
-    pico_lbl = ("views" if maior and maior.get("view_count") else "curtidas") + " no post de maior alcance (60 dias)"
+    pico_lbl = f"{met_lbl} no post de maior alcance (60 dias)"
     tk = ""
     tk_txt = f" TikTok atualizado em {e(cfg.get('tiktok_atualizado', ''))}." if cfg.get("tiktok_seguidores") else ""
     if cfg.get("tiktok_seguidores"):
@@ -175,7 +179,7 @@ a{{color:inherit}}
 <section class="w">
 <div class="nums">
 <div><b>{br(seg)}</b><span>seguidores no Instagram</span></div>
-<div><b>{br(media_views)}</b><span>views médias por Reels (últimos {len(vids)} posts)</span></div>
+{f'<div><b>{br(media_views)}</b><span>views médias por Reels (últimos {len(vids)} Reels)</span></div>' if len(vids) >= 3 else f'<div><b>{br(media_com)}</b><span>comentários médios por post</span></div>'}
 {f'<div><b>{br(d.get("media_count"))}</b><span>posts publicados</span></div>' if curt_ocultas else f'<div><b>{f"{eng:.1f}".replace(".", ",")}%</b><span>engajamento médio por post</span></div>'}
 <div><b>{pico}</b><span>{pico_lbl}</span></div>
 </div>
