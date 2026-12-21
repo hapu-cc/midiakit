@@ -1,0 +1,19 @@
+{
+  "_leia": "Ajustes manuais do mídia kit. 'excluir': nomes que não ganham página. 'influs': por nome artístico (igual à planilha): linha, destaques, cases extras (vêm antes da planilha), contato e números do TikTok (atualizados 1x por mês).",
+  "contato_padrao": "casting@hapucc.com",
+  "excluir": ["Laura te Leva"],
+  "influs": {
+    "Pedro Ottoni": {
+      "linha": "Ator e criador de conteúdo · Humor",
+      "destaques": ["Minha Primeira Namorada · Globoplay", "12 Signos de Valentina · Netflix"],
+      "contato": "pedroottoni@hapucc.com",
+      "tiktok_seguidores": 1200000, "tiktok_curtidas": 29600000, "tiktok_atualizado": "21/12/2026"
+    },
+    "Manu Morelli": {"cases": ["Tapete Vermelho Beleza Fatal", "MAC", "Francis"]},
+    "Nalim Kirch": {"cases": ["EBAC", "Opera Air", "L'Oréal Paris"]},
+    "Luana Victória": {"cases": ["Valdo Hair", "EBAC", "Airbrush"]},
+    "Manu Campani": {"cases": ["Gym Rats", "Nivea", "CeraVe"]},
+    "Reberth": {"cases": ["Netflix Brasil"]},
+    "Eddy Silva": {"cases": ["Magalu", "BYD", "Brastemp"]}
+  }
+}
