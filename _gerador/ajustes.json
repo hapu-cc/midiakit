@@ -1,5 +1,5 @@
 {
-  "_leia": "Ajustes manuais do mídia kit. 'excluir': nomes que não ganham página. 'influs': por nome artístico (igual à planilha): linha, destaques, cases extras (vêm antes da planilha), contato e números do TikTok (atualizados 1x por mês). 'resumo' é o texto de apresentação em 3ª pessoa (a página usa este em vez do RESUMO da planilha, que o influ escreve em 1ª pessoa no formulário).",
+  "_leia": "Ajustes manuais do mídia kit. 'excluir': nomes que não ganham página. 'influs': por nome artístico (igual à planilha): linha, destaques, cases extras (vêm antes da planilha), contato e números do TikTok (atualizados 1x por mês). 'resumo' é o texto de apresentação em 3ª pessoa (a página usa este em vez do RESUMO da planilha, que o influ escreve em 1ª pessoa no formulário). O e-mail de contato vem da bio do Instagram (o @hapucc.com); 'contato' aqui só se precisar forçar outro.",
   "contato_padrao": "casting@hapucc.com",
   "excluir": [
     "Laura te Leva"
@@ -11,7 +11,6 @@
         "Minha Primeira Namorada · Globoplay",
         "12 Signos de Valentina · Netflix"
       ],
-      "contato": "pedroottoni@hapucc.com",
       "tiktok_seguidores": 1200000,
       "tiktok_curtidas": 29600000,
       "tiktok_atualizado": "21/12/2026"

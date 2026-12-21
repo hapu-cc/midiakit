@@ -300,6 +300,9 @@ def main():
         except Exception as ex:
             msg = getattr(ex, "read", lambda: b"")().decode(errors="ignore")[:200] or str(ex)
             relatorio["erros"].append(f"{nome} (@{ig}): {msg}"); continue
+        hapu = [m for m in re.findall(r"[\w.+-]+@hapucc\.com", d.get("biography") or "", re.I)]
+        if hapu and not x.get("contato"): cfg["contato"] = hapu[0].lower()
+        elif not hapu: relatorio.setdefault("sem_email_hapu_na_bio", []).append(nome)
         os.makedirs(f"{RAIZ}/{sl}", exist_ok=True)
         open(f"{RAIZ}/{sl}/index.html", "w").write(pagina(cfg, d, hoje))
         relatorio["ok"].append(f"{nome} -> /{sl}/ ({d['followers_count']} seguidores)")
