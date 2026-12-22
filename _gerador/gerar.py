@@ -114,6 +114,7 @@ def pagina(cfg, d, hoje):
     g_rec = "".join(card(p) for p in rec)
 
     marcas = "".join(f"<li>{e(m)}</li>" for m in cfg.get("marcas", []))
+    secao_marcas = (f'<section class="w sec"><h2>Marcas que já trabalharam com {e(cfg["nome"].split()[0])}</h2><ul class="mc">{marcas}</ul></section>' if marcas else "")
     dest = "".join(f"<li>{e(x)}</li>" for x in cfg.get("destaques", []))
     pico = br(alc(maior)) if maior else "—"
     pico_lbl = f"{met_lbl} no post de maior alcance (60 dias)"
@@ -207,7 +208,7 @@ a{{color:inherit}}
 .mc{{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}}
 .mc li{{background:var(--card);border-radius:10px;padding:14px 20px;font-weight:700;font-size:17px}}
 </style>
-<section class="w sec"><h2>Marcas que já trabalharam com {e(cfg["nome"].split()[0])}</h2><ul class="mc">{marcas}</ul></section>
+{secao_marcas}
 
 <style>
 .ft{{background:#191917;color:#F4F3F1;margin-top:64px;padding:48px 0}}
