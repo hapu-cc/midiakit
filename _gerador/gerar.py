@@ -275,7 +275,12 @@ def main():
         nome = str(i["NOME ARTÍSTICO"]).strip(); sl = slug(nome); x = aj.get("influs", {}).get(nome, {})
         if so and sl != so: continue
         if nome in aj.get("excluir", []) or i["STATUS NO CASTING"] != "ATIVO":
-            relatorio["pulados"].append(f"{nome} (status {i['STATUS NO CASTING']} ou excluído)"); continue
+            relatorio["pulados"].append(f"{nome} (status {i['STATUS NO CASTING']} ou excluído)")
+            pasta = os.path.join(RAIZ, sl)
+            if sl and os.path.isfile(os.path.join(pasta, "index.html")):
+                import shutil; shutil.rmtree(pasta)  # saiu do casting: a página sai do ar
+                relatorio.setdefault("removidos", []).append(f"{nome} -> /{sl}/")
+            continue
         ig = handle(i["INSTAGRAM"])
         if not ig:
             relatorio["pulados"].append(f"{nome} (sem Instagram na planilha)"); continue
