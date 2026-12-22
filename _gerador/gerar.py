@@ -276,10 +276,6 @@ def main():
         if so and sl != so: continue
         if nome in aj.get("excluir", []) or i["STATUS NO CASTING"] != "ATIVO":
             relatorio["pulados"].append(f"{nome} (status {i['STATUS NO CASTING']} ou excluído)")
-            pasta = os.path.join(RAIZ, sl)
-            if sl and os.path.isfile(os.path.join(pasta, "index.html")):
-                import shutil; shutil.rmtree(pasta)  # saiu do casting: a página sai do ar
-                relatorio.setdefault("removidos", []).append(f"{nome} -> /{sl}/")
             continue
         ig = handle(i["INSTAGRAM"])
         if not ig:
@@ -311,6 +307,16 @@ def main():
         os.makedirs(f"{RAIZ}/{sl}", exist_ok=True)
         open(f"{RAIZ}/{sl}/index.html", "w").write(pagina(cfg, d, hoje))
         relatorio["ok"].append(f"{nome} -> /{sl}/ ({d['followers_count']} seguidores)")
+    if not so:  # página de quem não está mais ATIVO sai do ar
+        ativos = {slug(str(i["NOME ARTÍSTICO"]).strip()) for i in influs
+                  if i["STATUS NO CASTING"] == "ATIVO" and str(i["NOME ARTÍSTICO"]).strip() not in aj.get("excluir", [])}
+        import shutil
+        if len(ativos) < 5: ativos = None  # planilha lida errada: não apaga nada
+        for d in sorted(os.listdir(RAIZ)):
+            if ativos is None: break
+            if d.startswith(("_", ".")) or d in ativos: continue
+            if os.path.isfile(os.path.join(RAIZ, d, "index.html")):
+                shutil.rmtree(os.path.join(RAIZ, d)); relatorio.setdefault("removidos", []).append(f"/{d}/")
     json.dump(relatorio, open(f"{AQUI}/dados/relatorio.json", "w"), ensure_ascii=False, indent=1)
     print(json.dumps(relatorio, ensure_ascii=False, indent=1))
 
